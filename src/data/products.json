@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Bein Sport Package",
+    "category": "subscription",
+    "price": 9.99,
+    "isMultiple": 0,
+    "tags": [{ "name": "HD" }]
+  },
+  {
+    "id": 2,
+    "name": "Match Highlights",
+    "category": "video",
+    "price": 0,
+    "isMultiple": 1,
+    "tags": [{ "name": "Football" }, { "name": "Highlights" }]
+  },
+  {
+    "id": 3,
+    "name": "Live Stream Pass",
+    "category": "subscription",
+    "price": 14.99,
+    "isMultiple": 1,
+    "tags": [{ "name": "Live" }, { "name": "Multi-device" }]
+  },
+  {
+    "id": 4,
+    "name": "Kids Channel Pack",
+    "category": "subscription",
+    "price": 4.99,
+    "isMultiple": 0,
+    "tags": [{ "name": "Kids" }]
+  },
+  {
+    "id": 5,
+    "name": "Premium Sports Bundle",
+    "category": "subscription",
+    "price": 19.99,
+    "isMultiple": 1,
+    "tags": [{ "name": "HD" }, { "name": "Sport" }, { "name": "Exclusive" }]
+  },
+  {
+    "id": 6,
+    "name": "Documentary Vault",
+    "category": "video",
+    "price": 0,
+    "isMultiple": 1,
+    "tags": [{ "name": "Nature" }, { "name": "History" }]
+  },
+  {
+    "id": 7,
+    "name": "Weekend Match Pass",
+    "category": "subscription",
+    "price": 5.99,
+    "isMultiple": 0,
+    "tags": [{ "name": "Football" }]
+  },
+  {
+    "id": 8,
+    "name": "Full HD Movies",
+    "category": "video",
+    "price": 0,
+    "isMultiple": 1,
+    "tags": [{ "name": "Cinema" }, { "name": "HD" }]
+  },
+  {
+    "id": 9,
+    "name": "Multi-Sport Access",
+    "category": "subscription",
+    "price": 11.99,
+    "isMultiple": 1,
+    "tags": [{ "name": "Basketball" }, { "name": "Tennis" }]
+  },
+  {
+    "id": 10,
+    "name": "Interview Specials",
+    "category": "video",
+    "price": 0,
+    "isMultiple": 0,
+    "tags": [{ "name": "Exclusive" }]
+  },
+  {
+    "id": 11,
+    "name": "Live Studio Access",
+    "category": "subscription",
+    "price": 29.99,
+    "isMultiple": 1,
+    "tags": [{ "name": "Studio" }, { "name": "Live" }]
+  },
+  {
+    "id": 12,
+    "name": "Archive Classics",
+    "category": "video",
+    "price": 0,
+    "isMultiple": 1,
+    "tags": [{ "name": "Retro" }, { "name": "Archive" }]
+  }
+]
